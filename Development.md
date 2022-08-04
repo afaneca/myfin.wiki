@@ -13,4 +13,6 @@ Here's how to proceed after making a change to a schema of the DB:
 3. Enter `y` when prompted if you wish to overwrite the schema file
 3. Wait for generation. After completed, you'll be able to find the newly-created migration file in the db/migrations directory
 4. Run `vendor/bin/phinx migrate`
+
+_Note: Before merging the release PR into master, make sure to delete all old migration files. Only keep those relevant for this specific release._
  
