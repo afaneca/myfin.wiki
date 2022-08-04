@@ -9,7 +9,8 @@ Since `v1.8.0` ([#130](https://github.com/aFaneca/myfin/issues/130)), we started
 
 Here's how to proceed after making a change to a schema of the DB:  
 1. Run `vendor/bin/phinx-migrations generate`
-2. Set migration name, when promped. 
+2. Set migration name, when promped
+3. Enter `y` when prompted if you wish to overwrite the schema file
 3. Wait for generation. After completed, you'll be able to find the newly-created migration file in the db/migrations directory
 4. Run `vendor/bin/phinx migrate`
  
