@@ -1,5 +1,6 @@
 # Initial Setup
 ...
 
-# Updating
+# Maintenance
+## Updating MyFin
 ...
