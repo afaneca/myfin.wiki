@@ -6,12 +6,12 @@ This project relies on PHP's Slim framework for its backend and there's where mo
 3. Setup your webserver to work with slim ([Apache](http://www.slimframework.com/docs/v4/start/web-servers.html#apache-configuration) or [Nginx](http://www.slimframework.com/docs/v4/start/web-servers.html#nginx-configuration))
 4. Setup your webserver to correctly resolve your web app (set its root to %YOUR_SERVER%/%YOUR_DOMAINS_DIR%/myfin/web)
 5. Create `.env` file in `[PROJECT_DIR]/api/public/` with the following structure: 
- 
-DB_TABLE="[DB_NAME]"  
-DB_USER="[DB_USER]"  
-DB_PW="[DB_PASSWORD]"  
-DB_PORT="[MYSQL_PORT]"   
-
+~~~
+DB_TABLE="[DB_NAME]"
+DB_USER="[DB_USER]"
+DB_PW="[DB_PASSWORD]"
+DB_PORT="[MYSQL_PORT]"
+~~~
 # Maintenance
 ## Updating MyFin
 1. `cd` into project root directory
