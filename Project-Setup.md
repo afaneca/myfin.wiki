@@ -30,3 +30,20 @@ DB_PORT="[MYSQL_PORT]"
 7. Run `composer install`
 8. Run `cd public/`
 9. Run `../vendor/bin/phinx migrate`
+
+### Updating from pre-1.8.0 versions
+Since phinx db migrations support was only added in version `1.8.0`, we can't run `../vendor/bin/phinx migrate` directly when updating to a recent version from a pre-1.8.0 version.
+
+This is the correct step-by-step for this specific situation:
+1. Make sure your DB structure is up-to-date with the schema at version 1.8.0 (see [DB model here](https://github.com/aFaneca/myfin/blob/1.8.0/model/myfin_model.mwb) and [create db script here](https://github.com/aFaneca/myfin/blob/1.8.0/model/create_db_sql_script.sql))
+2. `cd` into project root directory
+3. Run `git add ./`
+4. Run `git stash`
+5. Run `git pull`
+6. Run `git stash apply`
+7. Run `cd [PROJECT_DIR]/myfin/api`
+8. Run `composer install`
+9. Run `cd public/`
+10. Run `../vendor/bin/phinx migrate --fake`
+
+From then on, for new updates, you can simply follow the regular instructions.
