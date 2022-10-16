@@ -63,7 +63,6 @@ _Coming soon..._
 _Coming soon..._
 
 ## Balance Snapshots
-_Coming soon..._
 As the months go by, MyFin keeps track of your accounts balances so that it can help you visualize and analyse how your patrimony grows over time.
 
 A technical method for making this work would be to setup cron jobs so that we could fetch all account balances at regular intervals and store that info on the database.
