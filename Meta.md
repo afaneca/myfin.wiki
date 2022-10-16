@@ -39,7 +39,7 @@ In the budget details:
 
 In the evolution stats:
 * Doesn't look through the transactions
-* Instead, it looks at balance snapshots for all accounts at the beggining of the month and compares it with the end of the month. The difference in terms of totals represents the month's balance
+* Instead, it looks at balance snapshots for all accounts at the beggining of the month and compares them with snapshots from the end of the month. The difference in terms of totals represents the month's balance
 * It provides a more realistic view of how your patrimony grew (or not) in that specific month
 
 If you see discrepancies between both values, it might be because:
