@@ -35,7 +35,7 @@ The month's balance value is **calculated differently** in the evolution stats c
 In the budget details:
 * Only transactions associated with a category are accounted for
 * Transfers for accounts marked as _"exclude from budget"_ are treated as expenses (e.g. loan repayment)
-* It gives a more practical view of how your expenses compare to your income (for instance, loan repayments, apart from premiums, are actually contributing and adding to your patrimony. However, in practical terms, they represent an expense that needs to be covered by your income, like any other)
+* It gives a more practical view of how your expenses compare to your income (for instance, loan repayments, apart from premiums, are actually contributing and adding to your patrimony. However, in practical terms, they still represent an immediate expense that needs to be covered by your income, like any other)
 
 In the evolution stats:
 * Doesn't look through the transactions
