@@ -5,7 +5,21 @@ _Coming soon..._
 _Coming soon..._
 
 ## Accounts
-_Coming soon..._
+### Types of account
+Myfin currently supports these account types:
+|code|type|
+|--|--|
+|CHEAC|Checking account|
+|SAVAC|Savings account|
+|CREAC|Credit card or loan|
+|INVAC|Investment account|
+|MEALAC|Meal card or allowance|
+|WALLET|Cash|
+
+As of right now, this attribute is only meaningfull in a presentation layer (in the way accounts are organized in the accounts list), but might have a more impactful role in the future.
+
+### Exclude from budgets attribute
+One important account attribute to keep in check is the exclude from budgets toggle. If you toggle it on for an account, all transfer transactions that have that specific account marked as the recipient will be treated as an expense when it comes to budget calculations and analysis (see [here](#why-do-the-values-from-the-budget-details-differ-from-the-evolution-stats)).
 
 ## Transacions
 Transactions can be of type:
@@ -16,6 +30,16 @@ Transactions can be of type:
 In logical terms, a transfer from `A -> B` is treated by the API as two different transactions:
 1. `X` amount is debited from `A`
 2. `X` amount is credited in `B` 
+
+However, for accessibility and data integrity, they're still stored as a single entry.
+
+
+Here's a typical DB representation of 3 different transactions: 1 debit, 1 credit and 1 transfer (simplified and truncated):
+| transaction_id | type | accounts_account_from_id | accounts_account_to_id | description|
+|--|--|--|--|--|
+|1|E|101|NULL|debit from `#101`|
+|2|I|NULL|101|credit to `#101`|
+|3|T|101|102|transfer from `#101` to `#102`|
 
 ## Categories
 _Coming soon..._
