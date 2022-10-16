@@ -30,7 +30,7 @@ _Coming soon..._
 
 # FAQ
 ## Why do the values from the budget details differ from the evolution stats?
-The month's balance value is calculated differently in the evolution stats and in the budget details.
+The month's balance value is **calculated differently** in the evolution stats compared to the budget details.
 
 In the budget details:
 * Only transactions associated with a category are accounted for
