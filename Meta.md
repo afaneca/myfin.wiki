@@ -8,7 +8,14 @@ _Coming soon..._
 _Coming soon..._
 
 ## Transacions
-_Coming soon..._
+Transactions can be of type:
+* Income/Credit
+* Expense/Debit
+* Transfer (between own accounts)
+
+In logical terms, a transfer from `A -> B` is treated by the API as two different transactions:
+1. `X` amount is debited from `A`
+2. `X` amount is credited in `B` 
 
 ## Categories
 _Coming soon..._
