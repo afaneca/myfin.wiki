@@ -5,7 +5,7 @@
 
 ## Database
 ### Migrations - changes to DB Schema
-Since `v1.8.0` ([#130](https://github.com/aFaneca/myfin/issues/130)), we started using [Phinx](https://phinx.org/) to manage database migrations, alongside [Phinx Migrations Generator](https://odan.github.io/phinx-migrations-generator/) to auto-generate the migration file after very change.  
+Since `v1.8.0` ([#130](https://github.com/aFaneca/myfin/issues/130)), we started using [Phinx](https://phinx.org/) to manage database migrations, alongside [Phinx Migrations Generator](https://odan.github.io/phinx-migrations-generator/) to auto-generate the migration file after every change.  
 
 Here's how to proceed after making a change to a schema of the DB:  
 1. Run `vendor/bin/phinx-migrations generate`
