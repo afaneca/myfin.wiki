@@ -12,5 +12,5 @@ Here's how to proceed after making a change to a schema of the DB. From /myfin/a
 2. Set migration name, when prompted
 3. Enter `y` when prompted if you wish to overwrite the schema file
 3. Wait for generation. After completed, you'll be able to find the newly-created migration file in the db/migrations directory
-4. Run `vendor/bin/phinx migrate`
+4. Run `vendor/bin/phinx migrate --configuration public/phinx.php`
  
