@@ -27,7 +27,7 @@ Here's my reasoning: everytime you make a car payment, for instance, you're actu
 
 By marking the car loan account as _"exclude from budget"_, you're telling MyFin to treat all transfers to that account as if they were expenses (for budgeting purposes only).
 
-## Transacions
+## Transactions
 Transactions can be of type:
 * Income/Credit
 * Expense/Debit
