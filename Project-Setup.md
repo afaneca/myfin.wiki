@@ -3,26 +3,33 @@ MyFin is a **self-hosted** solution. That means that in order for you to use the
 
 # Initial Setup
 1. Upload this project into your server (using `git clone` is the recommended path)
-2. Set the variable `REST_SERVER_PATH` from `consts.js` (_/js/consts.js_) to the base url of your API instance:
-````js
-var REST_SERVER_PATH = "https://api.querty.xyz/"; // PUT YOUR API INSTANCE BASE URL HERE
+2. At the root directory, create a new `.env` file (you can use the provided `.env.example` as a starting point). There, you need to set the URL endpoint to your API instance.
+````sh
+VITE_MYFIN_BASE_API_URL=https://api.querty.xyz/; # PUT YOUR API INSTANCE BASE URL HERE
+````
+3. Install the dependencies
+````sh
+npm install
+````
+4. Build the app
+````sh
+npm run build
+````
+5. Make the necessary web server changes to set a custom document root for the domain:
+````
+<PROJECT_ROOT>/dist
 ````
 
 # Updating
-1. Replace the old version of the project files withe the updates ones:
-````sh
-git add ./
-````
-2. Stash your current changes to the consts.js file amongst any others you might have wanted to make (keep in mind that your changes might interfere with the update)
-````sh
-git stash
-````
-3. Update the project files
+1. Update the project files
 ````sh
 git pull
 ````
-4. Apply your custom changes back on top of the updates files
+2. Install the dependencies
 ````sh
-git stash apply
+npm install
 ````
-
+3. Build the app
+````sh
+npm run build
+````
