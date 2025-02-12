@@ -1,7 +1,23 @@
 # Starting point
 MyFin is a **self-hosted** solution. That means that in order for you to use the frontends ([android](https://github.com/afaneca/myfin-android) or [web](https://github.com/afaneca/myfin)) you need to first setup and launch your own instance of the [API](https://github.com/afaneca/myfin) in your own server. You can find instructions on how to do that in [the wiki](https://github.com/afaneca/myfin-api/wiki/Getting-started).
 
-# Initial Setup
+You can get started using MyFin in one of 2 ways:
+- Through Docker or Docker Compose
+- Manually installing the api and frontend in your web server/machine
+
+# Docker
+We provide the following docker images:
+- [myfin-api](https://github.com/afaneca/myfin-api/pkgs/container/myfin-api) - docker image for the API, hosted by [ghcr.io](ghcr.io)
+- [myfin](https://github.com/afaneca/myfin/pkgs/container/myfin) - docker image for the web frontend, hosted by [ghcr.io](ghcr.io)
+
+We also maintain a [docker-compose config](https://github.com/afaneca/myfin/blob/master/docker-compose.yml) you can use to bootstrap the whole platform (api + web) by simply running:
+
+````sh
+docker compose up
+````
+
+# Manual installation
+## Initial Setup
 1. Upload this project into your server (using `git clone` is the recommended path)
 2. At the root directory, create a new `.env` file (you can use the provided `.env.example` as a starting point). There, you need to set the URL endpoint to your API instance.
 ````sh
@@ -20,7 +36,7 @@ npm run build
 <PROJECT_ROOT>/dist
 ````
 
-# Updating
+## Updating
 1. Update the project files
 ````sh
 git pull
