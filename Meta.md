@@ -16,8 +16,6 @@ Myfin currently supports these account types:
 |MEALAC|Meal card or allowance|
 |WALLET|Cash|
 
-As of right now, this attribute is only meaningful in a presentation layer (in the way accounts are organized in the accounts list), but might have a more impactful role in the future.
-
 ### Exclude from budgets attribute
 One important account attribute to keep in check is the exclude from budgets toggle. If you toggle it on for an account, all transfer transactions that have that specific account marked as the recipient will be treated as an expense when it comes to budget calculations and analysis (see [here](#why-do-the-values-from-the-budget-details-differ-from-the-evolution-stats)).
 
