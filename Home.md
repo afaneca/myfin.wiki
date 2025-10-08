@@ -1,1 +1,1 @@
-Welcome to the myfin wiki!
+The wiki has been moved [here](https://myfinbudget.com/docs/intro).
