@@ -1,1 +1,1 @@
-https://myfinbudget.com/docs/category/getting-started
+The wiki has been moved [here](https://myfinbudget.com/docs/category/getting-started).
